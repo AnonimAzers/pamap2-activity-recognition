@@ -1,0 +1,4 @@
+/pamap2+physical+activity+monitoring/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
